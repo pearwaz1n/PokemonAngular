@@ -1,0 +1,25 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.pokemon-card {
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+.pokemon-card-image {
+  padding: 2rem 1.5rem;
+}
+
+.pokemon-sprite {
+  width: 120px;
+  height: auto;
+}
+
+@media (max-width: 767px) {
+  .pokemon-card-image {
+    padding: 1.5rem;
+  }
+}
